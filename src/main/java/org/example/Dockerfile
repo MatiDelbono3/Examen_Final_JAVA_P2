@@ -1,0 +1,6 @@
+FROM mysql:8.0
+ENV MYSQL_DATABASE=PROG2_112025_Williner
+ENV MYSQL_USER=MDB00
+ENV MYSQL_PASSWORD=ElMatiProg
+ENV MYSQL_ROOT_PASSWORD=root
+ADD init.sql /docker-entrypoint-initdb.d/
